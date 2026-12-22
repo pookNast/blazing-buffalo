@@ -95,7 +95,7 @@ See `docs/self-learning/` for comprehensive documentation including:
 
 ## License
 
-Private - All rights reserved
+MITNC-1.0 (MIT + No Claude) - see [LICENSE](LICENSE).
 
 ---
 
